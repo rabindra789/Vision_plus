@@ -4,6 +4,15 @@ venv
 *.weights
 *.cfg
 *.names
+*.apk
+*.pt
+*.pth
+*.onnx
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
 
 ### Java ###
 # Compiled class file

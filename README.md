@@ -1,4 +1,3 @@
-
 # Vision +
 
 ## Overview
@@ -53,8 +52,8 @@ This project combines modern AI tools with a user-friendly API and PWA dashboard
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/rabindra789/Hackerspot
-   cd Hackerspot
+   git clone https://github.com/rabindra789/Vision_plus
+   cd Vision_plus
    ```
 
 2. Install dependencies:
